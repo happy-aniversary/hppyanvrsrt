@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi Reina | Feliz Aniversario</title>
+
+    <!-- Preconectar para Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fuentes premium: Playfair Display para encabazados, Outfit para cuerpo de texto -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Overlay de inicio interactivo (Requisito para reproducir audio en navegadores modernos) -->
+    <div id="start-screen" class="start-screen">
+        <div class="envelope-content">
+            <svg class="heart-icon" viewBox="0 0 32 29.6" xmlns="http://www.w3.org/2000/svg">
+                <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2
+                c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z" fill="#ff4d6d" />
+            </svg>
+            <h1>Para mi reina...</h1>
+            <p>Toca para comenzar nuestro viaje</p>
+        </div>
+    </div>
+
+    <!-- Contenedor principal de la página, oculto hasta la primera interacción -->
+    <div id="main-content" class="main-content hidden">
+
+        <!-- Elemento de Audio -->
+        <audio id="bg-music" loop>
+            <source src="song/Enrique Iglesias  Cuando Me Enamoro [Letra].mp3" type="audio/mpeg">
+        </audio>
+
+        <!-- Efecto dinámico de partículas flotantes (Corazones) -->
+        <div class="particles" id="particles"></div>
+
+        <!-- Hero Section Inmersiva -->
+        <header class="hero">
+            <h1 class="hero-title fade-in-el">Feliz Aniversario</h1>
+            <p class="subtitle fade-in-el delay-1">Mi amor infinito</p>
+            <div class="scroll-indicator fade-in-el delay-2">
+                <span>Nuestra historia</span>
+                <div class="arrow"></div>
+            </div>
+        </header>
+
+        <!-- Línea de Tiempo de Nuestra Historia -->
+        <section class="timeline-section">
+            <div class="container timeline-container">
+
+                <!-- Tarjeta 1 -->
+                <div class="glass-card letter-card reveal fade-up color-1">
+                    <p class="greeting">Mi reina,</p>
+                    <p>Agradezco tanto cada segundo que hemos compartido juntos. Cada risa, cada abrazo, cada
+                        conversación larga, incluso cada momento difícil que nos puso a prueba. Porque los momentos
+                        buenos nos hicieron felices, pero los momentos difíciles nos hicieron más fuertes. Y hoy,
+                        después de tantas peleas, inconvenientes, obstáculos y pruebas que parecían imposibles, seguimos
+                        aquí… uno al lado del otro, con más amor que nunca.</p>
+                </div>
+
+                <!-- Media 1: Collage de 2 fotos (sin recortes) -->
+                <div class="media-row reveal fade-in">
+                    <div class="media-item"><img src="Img/7d1c6799-2d0a-477e-a030-47a40aec5531.jpg" loading="lazy">
+                    </div>
+                    <div class="media-item"><img src="Img/8978e64e-650b-4db4-a880-4266cb67bf97.jpg" loading="lazy">
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2 -->
+                <div class="glass-card letter-card reveal fade-up color-2 align-right">
+                    <p>Quiero recalcar la paciencia tan inmensa que has tenido conmigo, tu voluntad inquebrantable, tu
+                        amor sincero y tu comprensión en los días en que no todo era fácil. Me siento profundamente
+                        orgulloso de nosotros, de lo que hemos construido, pero sobre todo me siento orgulloso de ti.
+                    </p>
+                </div>
+
+                <!-- Media 2: Video GIF 1 -->
+                <div class="media-center reveal fade-up">
+                    <div class="video-item">
+                        <video autoplay loop muted playsinline>
+                            <source src="vid/WhatsApp Video 2026-02-22 at 11.54.12 AM (1).mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 3 -->
+                <div class="glass-card letter-card reveal fade-up color-3">
+                    <p>Verte culminar tu carrera y ahora ejercerla es una de las cosas más hermosas que he podido
+                        presenciar. Sé cuánto te esforzaste, cuánto sacrificaste, cuántas noches de cansancio superaste.
+                        Y hoy verte cumplir tus sueños me llena el corazón de felicidad. No existen palabras suficientes
+                        para expresar lo mucho que te admiro. Te respeto por tu disciplina, por tu fortaleza, por tu
+                        carácter y por la mujer increíble en la que te has convertido.</p>
+                </div>
+
+                <!-- Media 3: Collage de 2 fotos -->
+                <div class="media-row reveal fade-in">
+                    <div class="media-item"><img src="Img/8a9376c4-f22f-446b-88ad-1ece6a82cba3.jpg" loading="lazy">
+                    </div>
+                    <div class="media-item"><img src="Img/8b475d20-8387-414d-9193-2ec0eada17d7.jpg" loading="lazy">
+                    </div>
+                </div>
+
+                <!-- Tarjeta 4 -->
+                <div class="glass-card letter-card reveal fade-up color-4 align-right">
+                    <p>Gracias por permitirme acompañarte en ese camino, por dejarme estar en tus procesos, en tus
+                        victorias y también en tus momentos de duda. Gracias por confiar en mí, por elegirme cada día,
+                        incluso cuando las circunstancias no eran perfectas.</p>
+                </div>
+
+                <!-- Media 4: Foto central grande -->
+                <div class="media-center reveal fade-up">
+                    <div class="media-item large"><img src="Img/abe77a89-21ee-4696-9503-d7d15ef4b621.jpg"
+                            loading="lazy"></div>
+                </div>
+
+                <!-- Tarjeta 5 -->
+                <div class="glass-card letter-card reveal fade-up color-5">
+                    <p>Te amo por tu corazón, por tu esencia, por tu manera de luchar por lo que quieres. Te amo por
+                        quién eres y por todo lo que aún vas a lograr. Y si algo tengo claro, es que quiero seguir
+                        caminando a tu lado, celebrando tus logros, apoyándote en tus metas y construyendo un futuro
+                        juntos, con la misma fuerza y el mismo amor que nos ha traído hasta aquí.</p>
+                </div>
+
+                <!-- Media 5: Collage de 2 fotos -->
+                <div class="media-row reveal fade-in">
+                    <div class="media-item"><img src="Img/d2423007-922f-4b27-af71-82b59ec2d599.jpg" loading="lazy">
+                    </div>
+                    <div class="media-item"><img src="Img/ddfdc785-fa5b-4bca-a641-cf2bfe52927b.jpg" loading="lazy">
+                    </div>
+                </div>
+
+                <!-- Tarjeta 6 -->
+                <div class="glass-card letter-card reveal fade-up color-1 align-right">
+                    <p>Cada día a tu lado descubro nuevas razones para enamorarme más de ti. Tu sonrisa ilumina mis
+                        mañanas y tu voz es el refugio perfecto cuando el mundo se vuelve ruidoso. Me encanta la forma
+                        en la que miras la vida, la pasión que le pones a cada pequeño detalle y cómo haces que hasta el
+                        día más ordinario se convierta en una aventura extraordinaria.</p>
+                </div>
+
+                <!-- Media 6: Video GIF 2 -->
+                <div class="media-center reveal fade-up">
+                    <div class="video-item">
+                        <video autoplay loop muted playsinline>
+                            <source src="vid/WhatsApp Video 2026-02-22 at 11.54.12 AM.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 7 -->
+                <div class="glass-card letter-card reveal fade-up color-2">
+                    <p>A veces me detengo a observarte cuando no te das cuenta, y me maravilla pensar en la inmensa
+                        suerte que tengo. ¿Cómo es posible que en este universo tan inmenso nos hayamos encontrado? Eres
+                        mi casualidad más hermosa, mi destino favorito y el hogar al que siempre quiero regresar.</p>
+                </div>
+
+                <!-- Media 7: Collage de 2 fotos -->
+                <div class="media-row reveal fade-in">
+                    <div class="media-item"><img src="Img/f00d560a-8d20-4de4-bb54-8ec8835e71f4.jpg" loading="lazy">
+                    </div>
+                    <div class="media-item"><img src="Img/fb51b4dd-54ee-45a3-b7e2-43bde5180596.jpg" loading="lazy">
+                    </div>
+                </div>
+
+                <!-- Tarjeta 8 FINAL -->
+                <div class="glass-card letter-card reveal fade-up color-6 highlight">
+                    <p>Y quiero prometerte algo. Prometo seguir cuidando de este amor como el tesoro más grande. Prometo
+                        ser tu compañero en las tormentas, tu fan número uno en tus éxitos, y el hombro en el que
+                        siempre puedas descansar. No importa cuántos años pasen, mis ojos siempre te mirarán con la
+                        misma admiración y el mismo brillo del primer día.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Romántico -->
+        <footer>
+            <div class="container">
+                <p>Con todo mi corazón,</p>
+                <div class="footer-heart">❤️</div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Script para animaciones y sonido -->
+    <script src="script.js"></script>
+</body>
+
+</html>
